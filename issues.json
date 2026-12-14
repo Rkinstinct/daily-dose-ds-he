@@ -2079,7 +2079,7 @@
     "title": "Agent Loop vs. Harness vs. Factory",
     "date": "2026-12-15",
     "url": "https://blog.dailydoseofds.com/p/agent-loop-vs-harness-vs-factory",
-    "access": "everyone",
+    "access": "full",
     "summary_he": {
       "tldr": "הגיליון מבדיל בין לולאת הסוכן, סביבת ההרצה שעוטפת אותה ותהליך הפיתוח שמחבר כמה סוכנים. הוא מציג ארבעה כללים לעבודה מקבילית בריפו אחד, שש שיטות לכוונון אוטומטי של מערכות LLM, ובחלק בשיתוף AWS דוגמה לשופט שמודד אם התשובה בכלל בתחום שהסוכן אמור לטפל בו.",
       "points": [
